@@ -1,28 +1,28 @@
 {
- "generatedAt": "2026-12-19T12:29:44.864097+00:00",
+ "generatedAt": "2026-12-19T19:13:11.976426+00:00",
  "source": "GitHub Search API + Git Tree API + jsDelivr file index",
  "authenticated": true,
  "queries": 22,
- "reposKept": 6248,
+ "reposKept": 6261,
  "reposFilteredOut": 43,
- "verifiedRepos": 4756,
+ "verifiedRepos": 4771,
  "verifiedBySource": {
-  "github-tree": 1963,
-  "jsdelivr": 2793
+  "github-tree": 1972,
+  "jsdelivr": 2799
  },
- "skillSignalRepos": 5595,
- "skillsCounted": 155705,
+ "skillSignalRepos": 5611,
+ "skillsCounted": 156043,
  "minStars": 3,
  "categoryCounts": {
-  "集成连接": 1116,
-  "数据科学": 586,
+  "集成连接": 1118,
+  "数据科学": 591,
   "Agent 框架": 371,
-  "科研学术": 522,
-  "编程开发": 1730,
-  "设计创意": 966,
+  "科研学术": 525,
+  "编程开发": 1731,
+  "设计创意": 967,
   "写作内容": 323,
   "文档办公": 308,
-  "浏览器自动化": 194,
+  "浏览器自动化": 195,
   "其他": 38,
   "效率工具": 79,
   "生物医药": 15
@@ -30,11 +30,11 @@
  "growth": {
   "windowHours": 24,
   "toleranceHours": 3,
-  "comparableRepos": 2379,
-  "positiveRepos": 1204,
-  "freshRepos": 2792,
-  "trackedRepos": 6064,
-  "firstObservedAt": "2026-12-12T14:54:02+00:00",
+  "comparableRepos": 2395,
+  "positiveRepos": 1187,
+  "freshRepos": 2812,
+  "trackedRepos": 6077,
+  "firstObservedAt": "2026-12-13T05:59:11+00:00",
   "status": "ready"
  },
  "refreshIntervalHours": 3
